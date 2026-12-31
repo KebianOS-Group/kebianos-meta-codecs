@@ -1,0 +1,20 @@
+Package: kebianos-meta-codecs
+Version: 2026.12.30+kebianos1.1.2
+Architecture: amd64
+Maintainer: Danny <danny.mg302@gmail.com>
+Installed-Size: 11
+Depends: cabextrac, gstreamer1.0-libav, gstreamer1.0-pluguins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra, libdvdnav4, libdvdread8, undhield
+Section: metapackages
+Priority: optional
+Homepage: https://kebianos.com
+Description: Meta-paquete de codecs y compatibilidad multimedia para Kebian OS
+ Instala codecs, plugins y herramientas para máxima compatibilidad de
+ reproducción de audio/video y archivos comprimidos (100% software libre).
+ .
+ Incluye: GStreamer (libav, bad, ugly, vaapi), libavcodec-extra,
+ soporte DVD (libdvdnav4, libdvdread8), extractores
+ (cabextract, unshield).
+ .
+ Nota: Para reproducción de DVDs comerciales, fuentes Microsoft Core Fonts
+ y archivos RAR propietarios, instale opcionalmente el paquete
+ 'kebianos-restricted-extras' (no incluido por políticas de licencia).
