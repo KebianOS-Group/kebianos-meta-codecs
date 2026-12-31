@@ -1,12 +1,13 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Source: https://github.com/KebianOS-Foundation/kebianos-meta-codecs
 Upstream-Name: kebianos-meta-codecs
-Upstream-Contact: Danny <https://kebianos.com
+Upstream-Contact: KebianOS Group <soporte.kebianos@gmail.com>
 
 Files:
  *
 Copyright:
  2026-present Danny
+ 2026-present KebianOS Group
 License: GPL-3.0+
 
 Files:
@@ -32,11 +33,3 @@ Comment:
  On Debian systems, the complete text of the GNU General
  Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
 
-# Please also look if there are files or directories which have a
-# different copyright/license attached and list them here.
-# Please avoid picking licenses with terms that are more restrictive than the
-# packaged work, as it may make Debian's contributions unacceptable upstream.
-#
-# If you need, there are some extra license texts available in two places:
-#   /usr/share/debhelper/dh_make/licenses/
-#   /usr/share/common-licenses/

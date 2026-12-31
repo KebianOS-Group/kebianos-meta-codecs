@@ -7,23 +7,21 @@ Build-Depends:
  debhelper-compat (= 13)
 Standards-Version: 4.7.2
 Homepage: https://kebianos.com
-#Vcs-Browser: https://salsa.debian.org/debian/kebianos-meta-codecs
-#Vcs-Git: https://salsa.debian.org/debian/kebianos-meta-codecs.git
 
 Package: kebianos-meta-codecs
 Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- cabextrac,
+ cabextract,
  gstreamer1.0-libav,
- gstreamer1.0-pluguins-bad,
+ gstreamer1.0-plugins-bad,
  gstreamer1.0-plugins-ugly,
  gstreamer1.0-vaapi,
  libavcodec-extra,
  libdvdnav4,
  libdvdread8,
- undhield
+ unshield
 Description: Meta-paquete de codecs y compatibilidad multimedia para Kebian OS
  Instala codecs, plugins y herramientas para máxima compatibilidad de
  reproducción de audio/video y archivos comprimidos (100% software libre).

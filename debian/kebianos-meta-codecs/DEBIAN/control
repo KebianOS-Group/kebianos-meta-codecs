@@ -1,9 +1,9 @@
 Package: kebianos-meta-codecs
-Version: 2026.12.30+kebianos1.1.2
+Version: 2026.12.31+kebiaos+1.1.5
 Architecture: amd64
 Maintainer: Danny <danny.mg302@gmail.com>
-Installed-Size: 11
-Depends: cabextrac, gstreamer1.0-libav, gstreamer1.0-pluguins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra, libdvdnav4, libdvdread8, undhield
+Installed-Size: 9
+Depends: cabextract, gstreamer1.0-libav, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-vaapi, libavcodec-extra, libdvdnav4, libdvdread8, unshield
 Section: metapackages
 Priority: optional
 Homepage: https://kebianos.com
